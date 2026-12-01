@@ -116,7 +116,7 @@ I'm communicative, dedicated, eager to learn, and open to new challenges. My goa
 
 - **Email:** [luisfernandorrzen@gmail.com](mailto\:luisfernandorrzen@gmail.com)
 - **Location:** Jacareí, São Paulo, Brazil
-- **GitHub:** [My GitHub Profile](https://github.com/SEU_USUARIO)
+- **GitHub:** [My GitHub Profile](https://github.com/luisreezende)
 
 ---
 
