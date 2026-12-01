@@ -1,3 +1,9 @@
+
+<p align="center">
+  🇧🇷 <strong>Português</strong> |
+  <a href="README.en.md">🇺🇸 English</a>
+</p>
+
 # Luis Fernando Rezende da Silva
 
 ### Computer Science Student | Estudante de Ciência da Computação
@@ -62,65 +68,3 @@ Busco minha primeira oportunidade profissional na área de tecnologia, especialm
 Sou uma pessoa comunicativa, dedicada, com facilidade para aprender e interesse em novos desafios. Quero transformar os conhecimentos adquiridos na graduação em experiência prática e continuar evoluindo na área de tecnologia.
 
 ---
-
-## 🇺🇸 English
-
-Hello! I'm a **Computer Science student at Universidade do Vale do Paraíba (UNIVAP), Brazil**, currently pursuing my degree and building my knowledge in technology.
-
-I'm interested in software development, programming, and technology. Throughout my academic journey, I'm developing my logical thinking and problem-solving skills.
-
-I have acquired **basic knowledge of Python and SQL through university classes**. This semester, I'm also studying **Operating Systems** as part of my degree.
-
-I'm currently looking for a **technology internship opportunity** where I can apply my academic knowledge, learn from experienced professionals, and develop my technical skills.
-
-### 🎓 Education
-
-- **Bachelor's Degree in Computer Science**
-- Universidade do Vale do Paraíba (UNIVAP)
-- Currently pursuing my degree.
-- **Expected graduation: December 2029.**
-
-### 💻 Academic Projects
-
-**🐍 StockPy — Inventory and Sales Management System**
-
-Academic project developed in Python, featuring product registration, inventory management, sales tracking, matrices, statistical analysis, and recursive algorithms.
-
-**📊 Demand Management System**
-
-Application project focused on organizing and managing requests, tracking tasks, and managing information.
-
-### 🛠️ Technical Knowledge
-
-- Python — Basic.
-- SQL — Basic.
-- Programming logic and algorithms.
-- Database fundamentals.
-- Computer science fundamentals.
-
-### 📚 Currently Studying
-
-- Operating Systems.
-- Programming logic and algorithms.
-- Computer Science fundamentals.
-- Programming skills development.
-
-### 🎯 Career Goals
-
-I'm looking for my first professional opportunity in technology, particularly through an internship.
-
-I'm communicative, dedicated, eager to learn, and open to new challenges. My goal is to turn academic knowledge into practical experience and continuously grow in the technology field.
-
----
-
-## 📫 Contact
-
-- **Email:** luisfernandorrzen@gmail.com
-- **Location:** Jacareí, São Paulo, Brazil
-- **GitHub:** [My GitHub Profile](https://github.com/SEU_USUARIO)
-
----
-
-<p align="center">
-  <i>Always learning, growing, and building my future in technology. 🚀</i>
-</p>
